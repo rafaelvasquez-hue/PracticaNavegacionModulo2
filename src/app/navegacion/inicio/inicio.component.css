@@ -1,24 +1,93 @@
+.contenedor {
+    background-color: #F3F6F4;
+    padding: 12;
+}
+
+.encabezado {
+    horizontal-align: center;
+    margin-top: 10;
+    margin-bottom: 10;
+}
 
 .titulo {
     font-size: 24;
     font-weight: bold;
+    color: #176B42;
     text-align: center;
-    margin-bottom: 15;
+    margin-top: 8;
 }
 
-.curso {
-    font-size: 18;
-    background-color: #EEEEEE;
+.subtitulo {
+    font-size: 13;
+    color: #607D8B;
+    text-align: center;
+    margin-top: 5;
+}
+
+.buscador {
+    background-color: #FFFFFF;
     color: #333333;
-    padding: 15;
-    margin: 5;
-    border-radius: 5;
+    font-size: 16;
+    border-width: 1;
+    border-color: #CCCCCC;
+    border-radius: 12;
+    padding: 12;
+    margin: 8 0;
 }
 
-.boton-detalle {
-    background-color: #607D8B;
-    color: white;
+.boton-actualizar {
+    background-color: #176B42;
+    color: #FFFFFF;
     font-size: 16;
-    margin-top: 20;
+    font-weight: bold;
+    border-radius: 12;
+    height: 48;
+    margin: 5 0;
+}
+
+.instrucciones {
+    font-size: 12;
+    color: #607D8B;
+    text-align: center;
+    margin: 10 0;
+    text-wrap: true;
+}
+
+.tarjeta-curso {
+    background-color: #FFFFFF;
     padding: 12;
+    min-height: 75;
+}
+
+.datos-curso {
+    margin-left: 12;
+}
+
+.nombre-curso {
+    font-size: 18;
+    font-weight: bold;
+    color: #263238;
+}
+
+.categoria-curso {
+    font-size: 13;
+    color: #607D8B;
+    margin-top: 4;
+}
+
+.boton-categoria {
+    background-color: #E8F5E9;
+    color: #176B42;
+    font-size: 24;
+    font-weight: bold;
+    border-radius: 20;
+    width: 45;
+    height: 45;
+    padding: 0;
+}
+
+.mensaje-error {
+    color: #D32F2F;
+    font-size: 12;
+    margin: 5;
 }

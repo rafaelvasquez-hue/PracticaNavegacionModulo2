@@ -1,0 +1,78 @@
+.contenedor {
+    background-color: #F1F8F4;
+    padding: 20;
+}
+
+.imagen {
+    horizontal-align: center;
+    margin-top: 20;
+    margin-bottom: 15;
+}
+
+.titulo {
+    font-size: 24;
+    font-weight: bold;
+    color: #1B5E20;
+    text-align: center;
+    margin-bottom: 15;
+}
+
+.codigo {
+    font-size: 14;
+    color: #607D8B;
+    text-align: center;
+    margin-bottom: 20;
+}
+
+.etiqueta {
+    font-size: 16;
+    font-weight: bold;
+    color: #333333;
+    margin-top: 15;
+    margin-bottom: 8;
+}
+
+.campo {
+    background-color: #FFFFFF;
+    color: #333333;
+    border-width: 1;
+    border-color: #81C784;
+    border-radius: 10;
+    font-size: 17;
+    padding: 12;
+}
+
+.categoria {
+    background-color: #E8F5E9;
+    color: #2E7D32;
+    font-size: 16;
+    padding: 15;
+    border-radius: 10;
+}
+
+.mensaje-error {
+    color: #D32F2F;
+    font-size: 13;
+    margin-top: 5;
+}
+
+.boton-guardar {
+    background-color: #2E7D32;
+    color: #FFFFFF;
+    font-weight: bold;
+    border-radius: 12;
+    height: 50;
+    margin-top: 25;
+}
+
+.boton-guardar:disabled {
+    background-color: #BDBDBD;
+}
+
+.boton-regresar {
+    background-color: #607D8B;
+    color: #FFFFFF;
+    border-radius: 12;
+    height: 50;
+    margin-top: 10;
+}

@@ -1,5 +1,4 @@
-
-<ActionBar title="Navegación">
+<ActionBar title="Catálogo de cursos">
 
     <NavigationButton visibility="collapsed">
     </NavigationButton>
@@ -12,19 +11,17 @@
 
 </ActionBar>
 
-<ScrollView>
+<GridLayout rows="auto, auto, auto, auto, *" class="contenedor">
 
-    <StackLayout class="p-20">
+    <!-- Encabezado -->
+
+    <StackLayout row="0" class="encabezado">
 
         <Image
             src="res://icono_cursos"
-            width="100"
-            height="100"
-            stretch="aspectFit"
-            horizontalAlignment="center"
-            marginBottom="15">
+            width="65"
+            height="65">
         </Image>
-
 
         <Label
             text="Catálogo de cursos"
@@ -32,32 +29,91 @@
         </Label>
 
         <Label
-            *ngIf="mensajeAndroid"
             [text]="mensajeAndroid"
-            class="indicador-plataforma">
+            class="subtitulo">
         </Label>
-
-
-        <Label
-            text="Cursos disponibles"
-            class="h2 text-center">
-        </Label>
-
-        <StackLayout *ngFor="let curso of cursos">
-
-            <Label
-                [text]="curso"
-                class="curso">
-            </Label>
-
-        </StackLayout>
-
-        <Button
-            text="Ir al detalle"
-            class="boton-detalle"
-            (tap)="irDetalle()">
-        </Button>
 
     </StackLayout>
 
-</ScrollView>
+    <!-- Formulario de búsqueda -->
+
+    <TextField
+        row="1"
+        hint="Buscar curso..."
+        [(ngModel)]="busqueda"
+        (ngModelChange)="filtrarCursos()"
+        class="buscador">
+    </TextField>
+
+    <!-- Botón con gestos y animación -->
+
+    <Button
+        row="2"
+        text="⟳ Actualizar catálogo"
+        class="boton-actualizar"
+        (tap)="animarBoton($event)"
+        (longPress)="onLongPress()">
+    </Button>
+
+    <Label
+        row="3"
+        text="Desliza hacia abajo para agregar cursos"
+        class="instrucciones">
+    </Label>
+
+    <!-- Pull to Refresh -->
+
+    <PullToRefresh
+        row="4"
+        (refresh)="onRefresh($event)">
+
+        <ListView
+            [items]="cursosFiltrados"
+            separatorColor="#DDDDDD">
+
+            <ng-template let-curso="item">
+
+                <FlexboxLayout
+                    flexDirection="row"
+                    alignItems="center"
+                    class="tarjeta-curso">
+
+                    <Image
+                        src="res://icono_cursos"
+                        width="40"
+                        height="40"
+                        (tap)="verDetalle(curso)">
+                    </Image>
+
+                    <StackLayout
+                        flexGrow="1"
+                         class="datos-curso"
+                            (tap)="verDetalle(curso)">
+
+                        <Label
+                            [text]="curso.nombre"
+                            class="nombre-curso">
+                        </Label>
+
+                        <Label
+                            [text]="curso.categoria"
+                            class="categoria-curso">
+                        </Label>
+
+                    </StackLayout>
+
+                    <Button
+                        text="⋮"
+                        class="boton-categoria"
+                        (tap)="cambiarCategoria(curso)">
+                    </Button>
+
+                </FlexboxLayout>
+
+            </ng-template>
+
+        </ListView>
+
+    </PullToRefresh>
+
+</GridLayout>

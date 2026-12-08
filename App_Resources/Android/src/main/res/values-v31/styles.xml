@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <style name="LaunchScreenTheme" parent="LaunchScreenThemeBase">
+
+        <item name="android:windowSplashScreenBackground">
+            #1B5E20
+        </item>
+
+        <item name="android:windowSplashScreenAnimatedIcon">
+            @drawable/icono_cursos
+        </item>
+
+        <item name="android:windowSplashScreenIconBackgroundColor">
+            #1B5E20
+        </item>
+
+    </style>
+
+</resources>

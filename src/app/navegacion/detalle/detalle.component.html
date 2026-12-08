@@ -1,22 +1,71 @@
-<ActionBar title="Detalle"></ActionBar>
+<ActionBar title="Detalle del curso">
+</ActionBar>
 
-<StackLayout class="p-20">
+<ScrollView>
 
-    <Label
-        text="Pantalla secundaria"
-        class="h1 text-center">
-    </Label>
+    <StackLayout class="contenedor">
 
-    <Label
-        text="Bienvenido al componente Detalle"
-        textWrap="true"
-        class="text-center">
-    </Label>
+        <Image
+            src="res://icono_cursos"
+            width="85"
+            height="85"
+            class="imagen">
+        </Image>
 
-    <Button
-        text="Regresar"
-        class="-primary"
-        (tap)="regresar()">
-    </Button>
+        <Label
+            text="Información del curso"
+            class="titulo">
+        </Label>
 
-</StackLayout>
+        <Label
+            [text]="'Código: ' + id"
+            class="codigo">
+        </Label>
+
+        <Label
+            text="Nombre del curso"
+            class="etiqueta">
+        </Label>
+
+        <TextField
+            hint="Ingrese el nombre"
+            [(ngModel)]="nombre"
+            #nombreControl="ngModel"
+            appNombreCurso
+            required
+            class="campo">
+        </TextField>
+
+        <Label
+            *ngIf="nombreControl.invalid && nombreControl.dirty"
+            text="Ingrese al menos 3 caracteres"
+            class="mensaje-error"
+            textWrap="true">
+        </Label>
+
+        <Label
+            text="Categoría"
+            class="etiqueta">
+        </Label>
+
+        <Label
+            [text]="categoria"
+            class="categoria">
+        </Label>
+
+        <Button
+            text="Guardar cambios"
+            class="boton-guardar"
+            [isEnabled]="nombreControl.valid"
+            (tap)="guardar()">
+        </Button>
+
+        <Button
+            text="Regresar al catálogo"
+            class="boton-regresar"
+            (tap)="regresar()">
+        </Button>
+
+    </StackLayout>
+
+</ScrollView>

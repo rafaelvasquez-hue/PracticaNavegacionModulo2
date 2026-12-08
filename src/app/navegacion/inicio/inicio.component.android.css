@@ -1,43 +1,34 @@
+/* Estilos generales */
+@import './inicio.component.css';
 
 /* Estilos exclusivos para Android */
 
-.titulo {
-    font-size: 24;
-    font-weight: bold;
-    text-align: center;
-    color: #1B5E20;
-    margin-bottom: 15;
+.contenedor {
+    background-color: #F1F8F4;
 }
 
-.curso {
-    font-size: 18;
+.titulo {
+    color: #1B5E20;
+}
+
+.boton-actualizar {
+    background-color: #2E7D32;
+    color: #FFFFFF;
+}
+
+.tarjeta-curso {
+    background-color: #FFFFFF;
+}
+
+.nombre-curso {
+    color: #1B5E20;
+}
+
+.boton-categoria {
     background-color: #E8F5E9;
     color: #2E7D32;
-    padding: 15;
-    margin: 5;
-    border-width: 1;
+}
+
+.buscador {
     border-color: #81C784;
-    border-radius: 5;
 }
-
-.boton-detalle {
-    background-color: #2E7D32;
-    color: white;
-    font-size: 16;
-    margin-top: 20;
-    padding: 12;
-    border-radius: 5;
-}
-
-
-.indicador-plataforma {
-    background-color: #C8E6C9;
-    color: #1B5E20;
-    font-size: 13;
-    font-weight: bold;
-    text-align: center;
-    padding: 8;
-    margin: 5 10 15 10;
-    border-radius: 10;
-}
-

@@ -1,138 +1,82 @@
 
-# Catálogo de cursos - NativeScript y Angular
+# Catálogo de cursos multiplataforma - Módulo 2
 
-## Evaluación del proyecto - Módulo 1
-
-### Autor
+## Autor
 
 Rafael Vásquez Alzamora
 
-### Descripción del proyecto
+## Descripción del proyecto
 
-Aplicación móvil y web desarrollada con NativeScript,
-Angular y TypeScript para la evaluación del Módulo 1
-del curso de Coursera.
+Aplicación desarrollada con NativeScript, Angular y TypeScript para gestionar un catálogo interactivo de cursos.
 
-El proyecto permite visualizar un catálogo de cursos,
-navegar entre componentes y personalizar los estilos
-según la plataforma de ejecución.
+El proyecto incorpora formularios con validaciones, navegación entre pantallas, actualización dinámica de listados, diálogos, notificaciones, gestos, animaciones y una pantalla de bienvenida personalizada.
+
+## Requisitos del Módulo 2
+
+1. ListView con una plantilla anidada mediante FlexboxLayout.
+2. Navegación desde el listado hacia el detalle utilizando RouterExtensions.navigate().
+3. Actualización del listado mediante el plugin Pull to Refresh.
+4. Diálogo Action para modificar la categoría de un curso.
+5. Notificaciones mediante el plugin Toasty.
+6. Vinculación bidireccional de datos mediante [(ngModel)].
+7. Validador personalizado mediante una directiva de Angular.
+8. Detección del gesto Long Press.
+9. Animación de rotación del botón Actualizar catálogo.
+10. Splash Screen personalizado para Android.
 
 ## Tecnologías utilizadas
 
-- NativeScript 9
-- Angular 22
-- TypeScript 6
+- NativeScript
+- Angular
+- TypeScript
+- Android Studio
 - Node.js
-- Android SDK
-- Java JDK 21
+- CSS
 - Git y GitHub
 
-## Cumplimiento de los requisitos de evaluación
+## Plugins utilizados
 
-| N.º | Requisito | Implementación |
-|---|---|---|
-| 1 | Plantilla Side Drawer | template-drawer-navigation-ng |
-| 2 | Dos componentes nuevos | InicioComponent y DetalleComponent |
-| 3 | Nuevo módulo de funcionalidad | NavegacionModule |
-| 4 | Submódulo de ruteo | NavegacionRoutingModule |
-| 5 | Integración al Side Drawer | Opción Navegación |
-| 6 | Servicio global | CursosService con providedIn: root |
-| 7 | Vista con ngFor | Listado dinámico de cursos |
-| 8 | CSS por plataforma | Archivos android.css e ios.css |
-| 9 | Icono personalizado | icono_cursos.png en App_Resources |
-| 10 | Variable exclusiva de Android | Condicional if (isAndroid) |
+- @nativescript-community/ui-pulltorefresh
+- @triniwiz/nativescript-toasty
 
-## Ubicación de los archivos principales
+## Funcionalidades
 
-- src/app/navegacion/inicio/
-- src/app/navegacion/detalle/
-- src/app/navegacion/navegacion.module.ts
-- src/app/navegacion/navegacion-routing.module.ts
-- src/app/services/cursos.service.ts
-- src/app/services/cursos.data.ts
-- src/app/app-routing.module.ts
-- src/app/app.component.html
+- Búsqueda de cursos por nombre y categoría.
+- Visualización del detalle de cada curso.
+- Edición y validación del nombre.
+- Actualización de categorías.
+- Incorporación aleatoria de nuevos cursos.
+- Notificaciones al usuario.
+- Detección de gestos y animaciones.
 
-## Estilos personalizados por plataforma
+## Instalación de dependencias
 
-- inicio.component.css
-- inicio.component.android.css
-- inicio.component.ios.css
+    npm ci
 
-Android utiliza colores verdes e iOS utiliza colores
-azules con bordes más redondeados.
+## Compilación para Android
 
-## Icono personalizado
+    tns build android
 
-El recurso gráfico se encuentra en:
+## Ejecución en Android
 
-App_Resources/Android/src/main/res/drawable-nodpi/icono_cursos.png
-
-## Coexistencia web y móvil
-
-El proyecto contiene dos aplicaciones:
-
-- Aplicación móvil: NativeScript + Angular.
-- Aplicación web: Angular, ubicada en la carpeta web.
-
-Ambas reutilizan los datos del archivo cursos.data.ts,
-mediante servicios Angular independientes.
-
-## Ejecutar la aplicación móvil
-
-Desde la raíz del proyecto:
-
-    npm.cmd install
-    tns.cmd doctor android
-    tns.cmd run android
-
-## Ejecutar la aplicación web
-
-Desde la raíz del proyecto:
-
-    cd web
-    npm.cmd install
-    npm.cmd start
-
-Abrir en el navegador la dirección indicada por Angular.
-
-## Pruebas realizadas
-
-- Navegación mediante el Side Drawer.
-- Navegación entre los componentes Inicio y Detalle.
-- Retorno a la pantalla principal.
-- Visualización dinámica del catálogo.
-- Aplicación de estilos específicos de Android.
-- Visualización del icono personalizado.
-- Detección de la plataforma Android.
-- Ejecución de la versión web.
-
-La versión iOS cuenta con estilos personalizados,
-pero no ha sido compilada ni probada debido a que
-el entorno de desarrollo utiliza Windows.
-
-## Aprendizajes adquiridos
-
-- Arquitectura modular de Angular.
-- Navegación entre componentes.
-- Inyección de dependencias.
-- Directivas estructurales.
-- Personalización de recursos nativos.
-- Estilos específicos por plataforma.
-- Reutilización de código entre aplicaciones web y móvil.
-
+    tns run android
 
 ## Plantilla original
 
-El proyecto está basado en la plantilla oficial de NativeScript
-con Angular y navegación mediante Side Drawer:
+https://github.com/NativeScript/nativescript-app-templates
 
-- Plantilla: @nativescript/template-drawer-navigation-ng
-- Repositorio oficial: https://github.com/NativeScript/nativescript-app-templates
-- Paquete oficial: https://www.npmjs.com/package/@nativescript/template-drawer-navigation-ng
+## Proyecto del Módulo 1
 
+https://github.com/rafaelvasquez-hue/PracticaNavegacion
 
-## Finalidad
+## Observaciones
 
-Proyecto académico desarrollado para la evaluación
-del Módulo 1 de Coursera.
+La aplicación fue compilada, instalada y ejecutada en un emulador Android.
+
+Los cambios del catálogo se almacenan en memoria durante la ejecución.
+
+La versión iOS no ha sido probada.
+
+## Finalidad académica
+
+Proyecto desarrollado para la evaluación del Módulo 2 de Coursera.
